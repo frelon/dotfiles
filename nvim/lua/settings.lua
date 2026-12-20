@@ -79,7 +79,7 @@ vim.api.nvim_create_autocmd(
         pattern = "*",
         group = "highlight_yank",
         callback = function()
-            vim.highlight.on_yank{higroup="IncSearch", timeout=700}
+            vim.hl.hl_op{higroup="IncSearch", timeout=700}
         end,
     }
 )
